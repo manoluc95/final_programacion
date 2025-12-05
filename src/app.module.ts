@@ -1,5 +1,5 @@
 import { Module } from '@nestjs/common';
-import { MusicController } from './musicController';
+import { MusicController } from './music.controller';
 import { MusicService } from './music.service';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { Musica } from './musica.entity';
