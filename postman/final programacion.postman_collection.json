@@ -1,0 +1,148 @@
+{
+	"info": {
+		"_postman_id": "52f61fe3-962a-4d92-8805-8537af5acea0",
+		"name": "final programacion",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "27231775",
+		"_collection_link": "https://solar-meteor-906490.postman.co/workspace/MODO-Vault~23f44e48-3273-4c19-96a9-f61bec3628e0/collection/27231775-52f61fe3-962a-4d92-8805-8537af5acea0?action=share&source=collection_link&creator=27231775"
+	},
+	"item": [
+		{
+			"name": "Musica",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/music",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"music"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Eliminar Musica",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/music",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"music"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Musica por id",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/music/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"music",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Musica por artista",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/music?artista=Luna García",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"music"
+					],
+					"query": [
+						{
+							"key": "artista",
+							"value": "Luna García"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Musica por titulo",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/music?titulo=Sol de verano",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"music"
+					],
+					"query": [
+						{
+							"key": "titulo",
+							"value": "Sol de verano"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Musica por titulo y artitsta",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/music?titulo=Sol de verano&artista=Luna García",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"music"
+					],
+					"query": [
+						{
+							"key": "titulo",
+							"value": "Sol de verano"
+						},
+						{
+							"key": "artista",
+							"value": "Luna García"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
