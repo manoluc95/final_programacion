@@ -1,4 +1,11 @@
-import { Controller, Delete, Get, Param, ParseIntPipe } from '@nestjs/common';
+import {
+  Controller,
+  Delete,
+  Get,
+  Param,
+  ParseIntPipe,
+  Query,
+} from '@nestjs/common';
 import { MusicService } from './music.service';
 import { Musica } from './musica.entity';
 
@@ -7,8 +14,11 @@ export class MusicController {
   constructor(private readonly musicService: MusicService) {}
 
   @Get()
-  async findAll(): Promise<Musica[]> {
-    return this.musicService.findAll();
+  async findAll(
+    @Query('artista') artista?: string,
+    @Query('titulo') titulo?: string,
+  ): Promise<Musica[]> {
+    return this.musicService.findAll(artista, titulo);
   }
 
   @Get(':id')
@@ -17,7 +27,7 @@ export class MusicController {
   }
 
   @Delete(':id')
-  async remove(id: number): Promise<void> {
+  async remove(@Param('id', ParseIntPipe) id: number): Promise<void> {
     return this.musicService.remove(id);
   }
 }
